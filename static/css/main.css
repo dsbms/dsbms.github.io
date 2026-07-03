@@ -417,6 +417,11 @@ tap-highlight-color: transparent;
     padding: 24px;
   }
   
+  .nom-io > * {
+    text-align: center;
+    justify-content: center;
+  }
+  
   .nom-arrow {
     align-items: center;
     text-align: center;
@@ -430,10 +435,12 @@ tap-highlight-color: transparent;
     flex-direction: column;
     gap: 12px;
     padding: 20px;
+    align-items: center;
   }
   
   .nom-level {
     text-align: center;
+    width: 100%;
   }
   
   .nom-sep {
@@ -443,6 +450,11 @@ tap-highlight-color: transparent;
   
   /* Nom chips */
   .nom-chips {
+    justify-content: center;
+  }
+  
+  .nom-out {
+    display: inline-flex;
     justify-content: center;
   }
   
@@ -654,6 +666,11 @@ tap-highlight-color: transparent;
     gap: 32px;
   }
   
+  .nom-io > * {
+    text-align: center;
+    justify-content: center;
+  }
+  
   .tool-card {
     flex-direction: column;
   }
@@ -661,6 +678,7 @@ tap-highlight-color: transparent;
   .nom-levels {
     flex-direction: column;
     gap: 16px;
+    align-items: center;
   }
   
   .nom-sep {
