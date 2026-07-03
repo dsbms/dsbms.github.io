@@ -125,7 +125,25 @@ h2.h2 { font-family:var(--display); font-weight:600; font-size:30px; color:var(-
 .nom-in { display:flex; flex-direction:column; gap:8px; font-family:var(--mono); font-size:14px; color:var(--muted); }
 .nom-arrow { display:flex; flex-direction:column; align-items:center; gap:8px; }
 .nom-arrow .g { font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); }
-.nom-arrow .a { font-size:30px; color:var(--gold); line-height:1; }
+.nom-arrow .a { 
+  font-size:30px; 
+  color:var(--gold); 
+  line-height:1;
+  position: relative;
+}
+
+/* Use pseudo-element for arrow so we can change it with CSS */
+.nom-arrow .a::before {
+  content: "→";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.nom-arrow .a > * {
+  visibility: hidden;
+}
 .nom-out { display:inline-flex; align-items:center; font-family:var(--mono); font-weight:600; font-size:24px; color:var(--ink); background:var(--gold-bg); border:1px solid var(--gold-bd); border-radius:5px; padding:12px 18px; }
 .nom-levels { padding:26px 34px; border-top:1px solid var(--line); display:flex; align-items:stretch; }
 .nom-level { flex:1; }
@@ -138,6 +156,7 @@ h2.h2 { font-family:var(--display); font-weight:600; font-size:30px; color:var(-
 /* teal variants of the arrow / output for non-Goslin diagrams */
 .nom-arrow.teal .g { color:var(--teal); }
 .nom-arrow.teal .a { color:var(--teal); }
+.nom-arrow.teal .a::before { color:var(--teal); }
 .nom-out.teal { color:var(--teal-d); background:var(--teal-bg); border-color:var(--line-4); }
 
 /* small class / format chips inside diagram panels */
@@ -410,25 +429,31 @@ tap-highlight-color: transparent;
     font-size: calc(20px * var(--font-scale, 1) * 0.95);
   }
   
-  /* Nomenclature panels */
+  /* Nomenclature panels - switch to vertical layout */
   .nom-io {
     grid-template-columns: 1fr;
     gap: 24px;
     padding: 24px;
-  }
-  
-  .nom-io > * {
-    text-align: center;
-    justify-content: center;
+    align-items: center;
   }
   
   .nom-arrow {
+    flex-direction: column;
     align-items: center;
     text-align: center;
+    order: 2;
   }
   
-  .nom-arrow .a {
-    transform: rotate(90deg);
+  .nom-arrow .a::before {
+    content: "↓";
+    transform: translate(-50%, -50%);
+  }
+  
+  /* Make input and output full width and centered */
+  .nom-io > div:first-child,
+  .nom-io > div:last-child {
+    width: 100%;
+    text-align: center;
   }
   
   .nom-levels {
@@ -669,6 +694,18 @@ tap-highlight-color: transparent;
   .nom-io > * {
     text-align: center;
     justify-content: center;
+  }
+  
+  .nom-arrow {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    order: 2;
+  }
+  
+  .nom-arrow .a::before {
+    content: "↓";
+    transform: translate(-50%, -50%);
   }
   
   .tool-card {
