@@ -5,6 +5,14 @@
       <img src="{{ "img/emblem.png" | relURL }}" alt="DSBMS emblem">
       <span>DSBMS</span>
     </a>
+    
+    {{- /* Mobile navigation toggle */ -}}
+    <button class="mobile-nav-toggle" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    
     <div class="navlinks">
       {{- $cur := .RelPermalink -}}
       {{ range site.Menus.main }}
@@ -12,6 +20,18 @@
         <a href="{{ .URL | relURL }}"{{ if $active }} class="active"{{ end }}>{{ .Name }}</a>
       {{ end }}
       <a class="nav-gh" href="{{ site.Params.github }}" target="_blank" rel="noopener">↗ GitHub</a>
+    </div>
+    
+    {{- /* Mobile navigation menu */ -}}
+    <div id="mobile-nav-menu" class="mobile-nav-menu">
+      <div class="navlinks">
+        {{- $cur := .RelPermalink -}}
+        {{ range site.Menus.main }}
+          {{- $active := or (eq $cur .URL) (and (ne .URL "/") (hasPrefix $cur .URL)) -}}
+          <a href="{{ .URL | relURL }}"{{ if $active }} class="active"{{ end }}>{{ .Name }}</a>
+        {{ end }}
+        <a class="nav-gh" href="{{ site.Params.github }}" target="_blank" rel="noopener">↗ GitHub</a>
+      </div>
     </div>
   </nav>
 </div>

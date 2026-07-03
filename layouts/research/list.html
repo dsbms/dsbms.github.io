@@ -43,12 +43,16 @@
 
 <section class="band-ink" style="margin-top:32px;">
   <div class="wrap" style="padding:56px 0;">
-    <div class="eyebrow" style="margin-bottom:14px;">Where we apply it</div>
-    <h2 class="h2" style="color:#fff; font-size:28px; margin-bottom:32px;">One toolset, many lipidomes</h2>
-    <div class="grid-3">
-      {{ range hugo.Data.research.applications }}
-        <div class="band-card"><h3>{{ .title }}</h3><p>{{ .body }}</p></div>
-      {{ end }}
+    <div class="band-content" style="flex-direction: column;">
+      <div class="band-text">
+        <div class="eyebrow" style="margin-bottom:14px;">Where we apply it</div>
+        <h2 class="h2" style="color:#fff; font-size:28px; margin-bottom:32px;">One toolset, many lipidomes</h2>
+      </div>
+      <div class="grid-3">
+        {{ range hugo.Data.research.applications }}
+          <div class="band-card"><h3>{{ .title }}</h3><p>{{ .body }}</p></div>
+        {{ end }}
+      </div>
     </div>
   </div>
 </section>
