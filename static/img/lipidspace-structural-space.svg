@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 470" width="660" height="470" role="img" aria-labelledby="lsT lsD" font-family="'IBM Plex Mono', ui-monospace, monospace">
+<title id="lsT">The shared structural space</title>
+<desc id="lsD">One point per lipid, positioned by structural similarity so that structurally related lipids fall close together, and coloured by lipid category: glycerophospholipids, glycerolipids, sphingolipids, sterols and fatty acyls. The five categories form distinct regions of the space.</desc>
+<rect width="660" height="470" fill="#ffffff"/>
+<g>
+  <circle cx="153.8" cy="141.2" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="319.5" cy="138.4" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="270.5" cy="149.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="143.2" cy="209.2" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="303.2" cy="150.8" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="187.4" cy="127.3" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="312.6" cy="150.6" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="334.6" cy="164.2" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="305.9" cy="98.0" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="263.8" cy="163.7" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="198.6" cy="232.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="355.6" cy="162.0" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="261.3" cy="259.1" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="247.1" cy="253.0" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="272.6" cy="205.4" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="255.1" cy="119.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="315.2" cy="173.3" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="259.3" cy="133.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="166.0" cy="181.3" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="180.2" cy="160.0" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="262.7" cy="225.4" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="254.8" cy="240.5" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="219.3" cy="209.1" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="243.8" cy="106.1" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="151.6" cy="113.4" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="234.1" cy="123.2" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="279.5" cy="166.8" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="256.1" cy="207.6" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="258.9" cy="196.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="242.6" cy="150.3" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="222.8" cy="198.5" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="337.5" cy="179.8" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="171.4" cy="229.1" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="257.3" cy="145.8" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="263.5" cy="193.7" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="399.8" cy="73.9" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="262.5" cy="142.8" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="212.9" cy="197.7" r="4.5" fill="#0090a9" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="459.8" cy="229.7" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="464.0" cy="254.4" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="450.1" cy="181.7" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="367.7" cy="214.6" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="491.4" cy="298.1" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="562.1" cy="255.0" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="424.0" cy="231.7" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="512.1" cy="237.1" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="479.0" cy="279.6" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="512.7" cy="255.1" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="548.8" cy="205.9" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="438.3" cy="232.0" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="425.6" cy="245.5" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="464.6" cy="259.3" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="515.9" cy="212.0" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="483.9" cy="250.4" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="501.0" cy="209.5" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="395.8" cy="209.5" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="465.0" cy="223.4" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="534.6" cy="234.2" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="445.4" cy="269.6" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="488.0" cy="213.1" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="485.0" cy="222.8" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="514.6" cy="206.3" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="499.4" cy="197.0" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="421.9" cy="192.1" r="4.5" fill="#d4a73e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="128.1" cy="301.8" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="155.8" cy="292.6" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="164.5" cy="253.0" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="177.4" cy="330.2" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="103.2" cy="283.4" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="169.7" cy="348.9" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="231.0" cy="317.1" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="196.3" cy="306.2" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="194.0" cy="294.5" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="133.0" cy="289.0" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="164.5" cy="275.5" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="210.2" cy="313.9" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="183.3" cy="281.2" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="154.5" cy="292.2" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="190.3" cy="301.5" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="190.3" cy="272.1" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="121.8" cy="254.4" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="172.9" cy="302.2" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="159.0" cy="292.3" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="230.6" cy="283.0" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="225.4" cy="258.8" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="95.6" cy="256.0" r="4.5" fill="#075a8e" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="579.6" cy="96.2" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="505.5" cy="118.3" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="568.5" cy="121.8" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="529.2" cy="94.4" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="564.3" cy="88.0" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="541.0" cy="107.9" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="523.7" cy="113.4" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="511.3" cy="101.5" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="492.0" cy="126.2" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="564.3" cy="117.6" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="533.9" cy="76.3" r="4.5" fill="#59b47d" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="341.3" cy="330.8" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="264.2" cy="331.2" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="385.2" cy="360.0" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="314.1" cy="321.2" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="344.8" cy="340.7" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="379.8" cy="350.2" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="355.3" cy="351.8" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="391.3" cy="353.7" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="303.7" cy="312.3" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="314.8" cy="329.6" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="363.7" cy="348.6" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="313.3" cy="321.8" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="391.9" cy="339.6" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="278.2" cy="345.1" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="345.2" cy="319.8" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="311.5" cy="317.5" r="4.5" fill="#af5331" stroke="#fff" stroke-width="1.5"/>
+</g>
+<g font-size="12.5" font-weight="600" fill="#3d5560">
+  <text x="248" y="96" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">GP</text>
+  <text x="468" y="166" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">GL</text>
+  <text x="150" y="348" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">SP</text>
+  <text x="536" y="62" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">ST</text>
+  <text x="330" y="382" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">FA</text>
+</g>
+<line x1="26" y1="400" x2="634" y2="400" stroke="#e2ebec" stroke-width="1"/>
+<g font-size="11.5">
+  <circle cx="31" cy="420" r="4.5" fill="#0090a9"/>
+  <text x="42" y="424" fill="#52666d">GP</text>
+  <text x="42" y="441" font-size="10" fill="#869a9f">Glycerophospholipids</text>
+  <circle cx="192.0" cy="420" r="4.5" fill="#d4a73e"/>
+  <text x="203.0" y="424" fill="#52666d">GL</text>
+  <text x="203.0" y="441" font-size="10" fill="#869a9f">Glycerolipids</text>
+  <circle cx="310.65" cy="420" r="4.5" fill="#075a8e"/>
+  <text x="321.65" y="424" fill="#52666d">SP</text>
+  <text x="321.65" y="441" font-size="10" fill="#869a9f">Sphingolipids</text>
+  <circle cx="429.29999999999995" cy="420" r="4.5" fill="#59b47d"/>
+  <text x="440.29999999999995" y="424" fill="#52666d">ST</text>
+  <text x="440.29999999999995" y="441" font-size="10" fill="#869a9f">Sterols</text>
+  <circle cx="511.65" cy="420" r="4.5" fill="#af5331"/>
+  <text x="522.65" y="424" fill="#52666d">FA</text>
+  <text x="522.65" y="441" font-size="10" fill="#869a9f">Fatty acyls</text>
+</g></svg>

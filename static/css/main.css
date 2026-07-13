@@ -118,72 +118,152 @@ h2.h2 { font-family:var(--display); font-weight:600; font-size:30px; color:var(-
 .foot-links { display:flex; gap:24px; font-family:var(--mono); font-size:12.5px; color:var(--teal); }
 .foot-license img { height:34px; }
 
-/* ---- nomenclature panel (landing) ---- */
-.nom { border:1px solid var(--line-2); border-radius:6px; overflow:hidden; }
-.nom-io { display:grid; grid-template-columns:1fr auto 1fr; gap:30px; align-items:center; padding:30px 34px; background:#f6fafb; }
-.nom-col-label { font-family:var(--mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--faint); margin-bottom:14px; }
-.nom-in { display:flex; flex-direction:column; gap:8px; font-family:var(--mono); font-size:14px; color:var(--muted); }
+/* ============================================================
+   DIAGRAM SYSTEM (landing)
 
-/* Horizontal layout optimization - left-align input and output */
-.nom-io > div:first-child,
-.nom-io > div:last-child {
-  text-align: left;
-}
-.nom-arrow { display:flex; flex-direction:column; align-items:center; gap:8px; }
-.nom-arrow .g { font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); }
-.nom-arrow .a { 
-  font-size:30px; 
-  color:var(--gold); 
-  line-height:1;
-  position: relative;
-}
+   One visual grammar, held across all four panels:
+     gold    the canonical artefact a stage produces and hands to the next
+     teal    computation — what the tool itself does
+     dashed  input, in whatever shape it happens to arrive
 
-/* Use pseudo-element for arrow so we can change it with CSS */
-.nom-arrow .a::before {
-  content: "→";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-}
+   Each panel's geometry is chosen to match its concept, so the shape carries
+   meaning instead of repeating a template: Goslin converges and then nests,
+   LipidCreator emits a spectrum, LipidSpace repeats one space three times,
+   mzTab-M snaps ragged input onto a grid.
+   ============================================================ */
 
-.nom-arrow .a > * {
-  visibility: hidden;
-}
-.nom-out { display:inline-flex; align-items:center; font-family:var(--mono); font-weight:600; font-size:24px; color:var(--ink); background:var(--gold-bg); border:1px solid var(--gold-bd); border-radius:5px; padding:12px 18px; }
-.nom-levels { padding:26px 34px; border-top:1px solid var(--line); display:flex; align-items:stretch; }
-.nom-level { flex:1; }
-.nom-level .lv { font-size:11px; letter-spacing:0.05em; text-transform:uppercase; color:var(--teal); margin-bottom:8px; font-weight:600; }
-.nom-level .lv.gold { color:var(--gold); }
-.nom-level .val { font-family:var(--mono); font-size:16px; color:var(--ink); }
-.nom-level .sub { font-size:12px; color:var(--faint); margin-top:6px; }
-.nom-sep { display:flex; align-items:center; color:#c5d3d6; font-size:18px; padding:0 6px; }
+.dgm { border:1px solid var(--line-2); border-radius:6px; overflow:hidden; background:#fff; }
+.dgm-stage { padding:30px 34px; background:#f6fafb; }
+.dgm-foot { padding:26px 34px; border-top:1px solid var(--line); background:#fff; }
+.dgm-label { font-family:var(--mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--faint); margin-bottom:14px; }
+.dgm-label.gold { color:var(--gold); }
+.dgm-label.teal { color:var(--teal); }
+.dgm-foot-t { font-family:var(--display); font-weight:600; font-size:15px; color:var(--ink); margin:0 0 3px; }
+.dgm-foot-s { font-size:13px; color:var(--faint); margin:0 0 20px; }
+.dgm-note { font-size:12.5px; line-height:1.5; color:var(--faint); margin-top:14px; }
+.dgm-note b { color:var(--muted); font-weight:600; }
 
-/* teal variants of the arrow / output for non-Goslin diagrams */
-.nom-arrow.teal .g { color:var(--teal); }
-.nom-arrow.teal .a { color:var(--teal); }
-.nom-arrow.teal .a::before { color:var(--teal); }
-.nom-out.teal { color:var(--teal-d); background:var(--teal-bg); border-color:var(--line-4); }
+/* input → tool → output stage */
+.dgm-io { display:grid; grid-template-columns:1fr auto 1fr; gap:30px; align-items:center; }
+/* When the output is a chart the row is tall, so top-align the columns — otherwise
+   the short input column floats in the middle with a dead gap above it. */
+.dgm-io.io-wide { grid-template-columns:0.75fr auto 1.55fr; align-items:start; }
+.dgm-io.io-wide .dgm-arrow { align-self:center; }
 
-/* small class / format chips inside diagram panels */
-.nom-chips { display:flex; flex-wrap:wrap; gap:7px; }
-.nom-chip { font-family:var(--mono); font-size:12px; color:var(--muted); background:#fff; border:1px solid var(--line-3); border-radius:3px; padding:5px 9px; }
-.nom-chip.gold { color:var(--gold-ink); background:var(--gold-bg); border-color:var(--gold-bd); }
-.nom-chip.teal { color:var(--teal-d); background:var(--teal-bg); border-color:var(--line-4); }
+/* the process arrow. Always teal — teal is what a tool does. */
+.dgm-arrow { display:flex; flex-direction:column; align-items:center; gap:6px; text-align:center; }
+.dgm-arrow .name { font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal); white-space:nowrap; }
+.dgm-arrow .glyph { font-size:26px; line-height:1; color:var(--teal); }
+.dgm-arrow .verb { font-family:var(--mono); font-size:11px; color:var(--faint-2); }
 
-/* structural-space projection (LipidSpace diagram) */
-.nom-projection { display:block; width:100%; height:auto; background:#fff; border:1px solid var(--line-3); border-radius:5px; }
+/* inputs arrive dashed — they have no agreed shape yet */
+.dgm-in { display:flex; flex-direction:column; gap:7px; }
+.dgm-in-row { background:#fff; border:1px dashed var(--line-3); border-radius:4px; padding:8px 11px; }
+.dgm-in-row .v { font-family:var(--mono); font-size:13px; color:var(--muted); word-break:break-word; }
+.dgm-in-row .k { font-size:10.5px; color:var(--faint-2); margin-top:3px; }
 
-/* tabular input (LipidSpace diagram) */
-.nom-table { width:100%; border-collapse:collapse; font-family:var(--mono); font-size:12.5px; background:#fff; border:1px solid var(--line-3); border-radius:5px; overflow:hidden; }
-.nom-table th, .nom-table td { text-align:right; padding:6px 12px; border-bottom:1px solid var(--line-2); }
-.nom-table th { color:var(--faint); font-weight:500; font-size:10px; letter-spacing:0.06em; text-transform:uppercase; background:#f6fafb; }
-.nom-table th:first-child, .nom-table td:first-child { text-align:left; color:var(--ink); }
-.nom-table td { color:var(--muted); }
-.nom-table tr:last-child td { border-bottom:none; }
+/* the canonical artefact. Always gold. */
+.dgm-out { display:inline-flex; align-items:center; font-family:var(--mono); font-weight:600; font-size:22px; color:var(--ink); background:var(--gold-bg); border:1px solid var(--gold-bd); border-radius:5px; padding:12px 18px; }
+
+.dgm-chips { display:flex; flex-wrap:wrap; gap:7px; }
+.dgm-chip { font-family:var(--mono); font-size:12px; color:var(--muted); background:#fff; border:1px solid var(--line-3); border-radius:3px; padding:5px 9px; }
+.dgm-chip.dash { border-style:dashed; }
+.dgm-chip.gold { color:var(--gold-ink); background:var(--gold-bg); border-color:var(--gold-bd); }
+.dgm-chip.teal { color:var(--teal-d); background:var(--teal-bg); border-color:var(--line-4); }
+
+.dgm-fig { display:block; width:100%; height:auto; background:#fff; border:1px solid var(--line-3); border-radius:5px; }
+/* for figures that already carry their own panel borders */
+.dgm-fig.bare { border:none; border-radius:0; background:none; }
+
+.dgm-table { width:100%; border-collapse:collapse; font-family:var(--mono); font-size:12.5px; background:#fff; border:1px solid var(--line-3); border-radius:5px; overflow:hidden; }
+.dgm-table th, .dgm-table td { text-align:right; padding:6px 12px; border-bottom:1px solid var(--line-2); }
+.dgm-table th { color:var(--faint); font-weight:500; font-size:10px; letter-spacing:0.06em; text-transform:uppercase; background:#f6fafb; }
+.dgm-table th:first-child, .dgm-table td:first-child { text-align:left; color:var(--ink); }
+.dgm-table td { color:var(--muted); }
+.dgm-table tr:last-child td { border-bottom:none; }
+
+/* ---- 01 Goslin — the funnel: many dialects, one canonical name ----
+   .gos-op is set to the same height as .dgm-label so the curves start level with
+   the first input row without hard-coding an offset. */
+.gos-funnel { display:grid; grid-template-columns:1fr 104px 1fr; align-items:stretch; }
+.gos-mid { display:flex; flex-direction:column; }
+.gos-op { font-family:var(--mono); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--teal); text-align:center; margin-bottom:14px; }
+.gos-converge { display:block; flex:1; width:100%; min-height:200px; }
+.gos-converge path { fill:none; stroke:var(--line-3); stroke-width:1.2; vector-effect:non-scaling-stroke; }
+.gos-converge .hot { fill:var(--gold-br); stroke:#fff; stroke-width:1.5; vector-effect:non-scaling-stroke; }
+.gos-canon { display:flex; flex-direction:column; justify-content:center; padding-left:24px; }
+
+/* ---- 02 LipidCreator — the pipeline is genuinely sequential ---- */
+.dgm-steps { display:grid; grid-template-columns:repeat(4,1fr); }
+.dgm-step { position:relative; padding-right:30px; }
+.dgm-step .n { font-family:var(--mono); font-size:10.5px; color:var(--faint-2); }
+.dgm-step .t { font-family:var(--display); font-weight:600; font-size:14.5px; color:var(--ink); margin:6px 0 4px; }
+.dgm-step .s { font-size:12px; line-height:1.45; color:var(--faint); }
+.dgm-step::after { content:"→"; position:absolute; right:9px; top:14px; color:#c5d3d6; font-size:15px; }
+.dgm-step:last-child { padding-right:0; }
+.dgm-step:last-child::after { content:none; }
+.dgm-step.hands-on .t { color:var(--gold-ink); }
+
+/* ---- 03 LipidSpace — comparison is the point, so show it ---- */
+.ls-dist { display:flex; flex-wrap:wrap; gap:9px; align-items:center; margin-top:16px; }
+.ls-dist .k { font-family:var(--mono); font-size:10.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--faint); margin-right:4px; }
+.ls-pair { font-family:var(--mono); font-size:12.5px; color:var(--muted); background:var(--teal-bg); border:1px solid var(--line-4); border-radius:3px; padding:5px 10px; }
+.ls-pair b { color:var(--teal-d); font-weight:600; }
+
+/* ---- 04 mzTab-M · mzQC — ragged in, aligned out ----
+   The inputs are deliberately mis-set: different column counts, ragged right
+   edges, a hole where a value should be. The output snaps onto one grid. */
+.mz-ragged { display:flex; flex-direction:column; gap:9px; }
+.mz-card { background:#fff; border:1px dashed var(--line-3); border-radius:4px; padding:9px 11px; }
+.mz-card:nth-child(1) { margin-right:30px; }
+.mz-card:nth-child(2) { margin-left:16px; margin-right:4px; }
+.mz-card:nth-child(3) { margin-right:44px; }
+.mz-card .h { font-family:var(--mono); font-size:9.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--faint-2); margin-bottom:7px; }
+.mz-cells { display:flex; flex-wrap:wrap; gap:4px; font-family:var(--mono); font-size:11px; color:var(--muted); }
+.mz-cells span { background:var(--slate-bg); border-radius:2px; padding:2px 6px; white-space:nowrap; }
+.mz-cells span.hole { background:repeating-linear-gradient(135deg,#f2f5f6 0 4px,#e7ecee 4px 8px); color:var(--faint-2); }
+
+.mz-record { background:#fff; border:1px solid var(--gold-bd); border-radius:5px; overflow:hidden; }
+.mz-row { display:grid; grid-template-columns:48px 1fr; border-top:1px solid var(--line-2); }
+.mz-row:first-child { border-top:none; }
+.mz-row .p { font-family:var(--mono); font-weight:600; font-size:10.5px; color:var(--gold-ink); background:var(--gold-bg); border-right:1px solid var(--gold-bd); padding:8px; display:flex; align-items:center; }
+.mz-row .c { font-family:var(--mono); font-size:11.5px; color:var(--muted); padding:8px 11px; display:flex; gap:14px; flex-wrap:wrap; }
+.mz-row .c i { font-style:normal; color:var(--ink); }
+
+/* mzQC metrics. Status is never colour alone — every dot carries a word. */
+.qc-strip { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.qc-metric { display:grid; grid-template-columns:8px 1fr auto; gap:6px 11px; align-items:center; border:1px solid var(--line-2); border-radius:5px; padding:12px 14px; background:#fff; }
+.qc-gauge { grid-column:2 / -1; position:relative; height:6px; background:var(--line-2); border-radius:3px; }
+.qc-gauge i { position:absolute; left:0; top:0; bottom:0; border-radius:3px; background:var(--teal); }
+.qc-gauge i.over { background:#b0561e; }
+.qc-gauge b { position:absolute; top:-4px; bottom:-4px; width:2px; border-radius:1px; background:var(--faint-2); }
+.qc-scale { grid-column:2 / -1; display:flex; justify-content:space-between; font-family:var(--mono); font-size:9.5px; color:var(--faint-2); }
+.qc-dot { width:8px; height:8px; border-radius:50%; flex:none; }
+.qc-dot.ok { background:#2f8f5b; }
+.qc-dot.flag { background:#b0561e; }
+.qc-metric .m { font-size:13px; color:var(--ink-3); }
+.qc-metric .v { font-family:var(--mono); font-size:13px; font-weight:600; color:var(--ink); }
+.qc-metric .st { font-family:var(--mono); font-size:10px; letter-spacing:0.06em; text-transform:uppercase; color:var(--faint); }
+
+/* ---- the four panels are one pipeline: show the hand-off ---- */
+.pipe { display:flex; align-items:center; gap:14px; padding:30px 0 0; }
+.pipe .node { width:9px; height:9px; flex:none; transform:rotate(45deg); background:var(--gold-br); }
+.pipe .txt { font-family:var(--mono); font-size:11.5px; color:var(--muted); white-space:nowrap; }
+.pipe .line { flex:1; height:1px; background:var(--line-3); }
+
+/* ---- the grammar, stated once ---- */
+.grammar { display:flex; flex-wrap:wrap; gap:24px; align-items:center; padding:14px 18px; background:var(--panel); border:1px solid var(--line); border-radius:6px; font-size:12.5px; color:var(--muted); }
+.grammar .item { display:flex; align-items:center; gap:9px; }
+.grammar .sw { width:13px; height:13px; border-radius:3px; flex:none; }
+.grammar .sw.gold { background:var(--gold-bg); border:1px solid var(--gold-bd); }
+.grammar .sw.teal { background:var(--teal-bg); border:1px solid var(--teal); }
+.grammar .sw.dash { background:#fff; border:1px dashed var(--line-3); }
+
+/* ---- the LIFS suite illustration ---- */
+.suite-fig { display:block; width:100%; max-width:940px; height:auto; margin:0 auto 8px; }
 
 /* sub-caption above a diagram */
-.diagram-cap { display:flex; align-items:baseline; gap:10px; margin:0 0 14px; }
+.diagram-cap { display:flex; align-items:baseline; gap:10px; margin:0 0 14px; flex-wrap:wrap; }
 .diagram-cap .t { font-family:var(--mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); }
 .diagram-cap .t.teal { color:var(--teal); }
 .diagram-cap .d { font-size:13px; color:var(--faint); }
@@ -435,72 +515,90 @@ tap-highlight-color: transparent;
     font-size: calc(20px * var(--font-scale, 1) * 0.95);
   }
   
-  /* Nomenclature panels - switch to vertical layout */
-  .nom-io {
+  /* Diagram panels — every stage collapses to a single column */
+  .dgm-stage, .dgm-foot {
+    padding: 22px 18px;
+  }
+  
+  .dgm-io, .dgm-io.io-wide, .gos-funnel {
     grid-template-columns: 1fr;
-    gap: 24px;
-    padding: 24px;
-    align-items: center;
+    gap: 22px;
   }
   
-  .nom-arrow {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    order: 2;
-  }
-  
-  .nom-arrow .a::before {
-    content: "↓";
-    transform: translate(-50%, -50%);
-  }
-  
-  /* Make input and output full width and centered in vertical layout */
-  .nom-io > div:first-child,
-  .nom-io > div:last-child {
-    width: 100%;
-    text-align: center;
-  }
-  
-  .nom-levels {
-    flex-direction: column;
-    gap: 12px;
-    padding: 20px;
-    align-items: center;
-  }
-  
-  .nom-level {
-    text-align: center;
-    width: 100%;
-  }
-  
-  .nom-sep {
+  .dgm-arrow .glyph {
     transform: rotate(90deg);
-    padding: 0 20px;
   }
   
-  /* Nom chips */
-  .nom-chips {
-    justify-content: center;
+  .dgm-out {
+    font-size: calc(19px * var(--font-scale, 1));
+    padding: 10px 14px;
   }
   
-  .nom-out {
-    display: inline-flex;
-    justify-content: center;
-  }
-  
-  .nom-chip {
+  .dgm-chip {
     font-size: calc(12px * var(--font-scale, 1));
     padding: 4px 8px;
   }
   
-  /* Tables */
-  .nom-table {
-    font-size: calc(12.5px * var(--font-scale, 1));
+  /* The funnel's converging curves only read side-by-side; stacked, the tool
+     name carries the hand-off instead. */
+  .gos-converge {
+    display: none;
   }
   
-  .nom-table th, .nom-table td {
-    padding: 4px 8px;
+  .gos-mid {
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .gos-op {
+    margin-bottom: 0;
+  }
+  
+  .gos-op::after {
+    content: " ↓";
+  }
+  
+  .gos-canon {
+    padding-left: 0;
+  }
+  
+  
+  .dgm-steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .dgm-step {
+    padding-right: 0;
+  }
+  
+  .dgm-step::after {
+    content: none;
+  }
+  
+  .mz-card:nth-child(1),
+  .mz-card:nth-child(2),
+  .mz-card:nth-child(3) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .mz-row {
+    grid-template-columns: 42px 1fr;
+  }
+  
+  .qc-strip {
+    grid-template-columns: 1fr;
+  }
+  
+  .pipe .txt {
+    white-space: normal;
+  }
+  
+  .grammar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
   }
   
   /* Lead card */
@@ -692,45 +790,60 @@ tap-highlight-color: transparent;
     gap: 16px;
   }
   
-  .area-row, .two-col, .lead-card, .nom-io {
+  .area-row, .two-col, .lead-card {
     grid-template-columns: 1fr;
     gap: 32px;
   }
   
-  .nom-io > * {
-    text-align: center;
+  .dgm-io, .dgm-io.io-wide, .gos-funnel {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  
+  .dgm-arrow .glyph {
+    transform: rotate(90deg);
+  }
+  
+  .gos-converge {
+    display: none;
+  }
+  
+  .gos-mid {
+    flex-direction: row;
     justify-content: center;
   }
   
-  .nom-arrow {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    order: 2;
+  .gos-op {
+    margin-bottom: 0;
   }
   
-  .nom-arrow .a::before {
-    content: "↓";
-    transform: translate(-50%, -50%);
+  .gos-op::after {
+    content: " ↓";
+  }
+  
+  .gos-canon {
+    padding-left: 0;
   }
   
   .tool-card {
     flex-direction: column;
   }
   
-  .nom-levels {
-    flex-direction: column;
-    gap: 16px;
-    align-items: center;
+  
+  .dgm-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
   }
   
-  .nom-sep {
-    transform: rotate(90deg);
-    padding: 0 16px;
+  .dgm-step:nth-child(2)::after {
+    content: none;
   }
   
-  .nom-arrow .a {
-    transform: rotate(90deg);
+  .mz-card:nth-child(1),
+  .mz-card:nth-child(2),
+  .mz-card:nth-child(3) {
+    margin-left: 0;
+    margin-right: 0;
   }
   
   .foot-inner {
@@ -788,25 +901,45 @@ tap-highlight-color: transparent;
     gap: 40px;
   }
   
-  .nom-io {
-    grid-template-columns: 1fr auto 1fr;
-    gap: 24px;
+  /* Still stacked here: side-by-side would squeeze the spectrum and the
+     projection into ~300px, where their labels stop being readable. */
+  .dgm-io, .dgm-io.io-wide, .gos-funnel {
+    grid-template-columns: 1fr;
+    gap: 26px;
   }
   
-  .nom-arrow .a {
-    transform: rotate(0deg);
+  .dgm-arrow .glyph {
+    transform: rotate(90deg);
   }
   
-  .nom-levels {
+  .gos-converge {
+    display: none;
+  }
+  
+  .gos-mid {
     flex-direction: row;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
   }
   
-  .nom-sep {
-    transform: rotate(0deg);
-    padding: 0 6px;
+  .gos-op {
+    margin-bottom: 0;
+  }
+  
+  .gos-op::after {
+    content: " ↓";
+  }
+  
+  .gos-canon {
+    padding-left: 0;
+  }
+  
+  .dgm-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  
+  .dgm-step:nth-child(2)::after {
+    content: none;
   }
   
   /* Tool cards */
@@ -866,12 +999,6 @@ tap-highlight-color: transparent;
     gap: 18px;
   }
   
-  /* Optimize horizontal flow chart layout */
-  .nom-io > div:first-child,
-  .nom-io > div:last-child {
-    text-align: left;
-  }
-
   /* Navigation */
   .navlinks {
     gap: 24px;
@@ -927,31 +1054,6 @@ tap-highlight-color: transparent;
     display: none;
   }
   
-  /* Hero and other layouts - restore original */
-  .hero, .lead-card, .area-row, .two-col, .nom-io {
-    grid-template-columns: unset;
-  }
-  
-  /* Optimize horizontal flow chart layout */
-  .nom-io > div:first-child,
-  .nom-io > div:last-child {
-    text-align: left;
-  }
-  
-  .nom-arrow {
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-  }
-  
-  .nom-arrow .a::before {
-    content: "→";
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-  }
-  
   /* Tool cards */
   .tool-card {
     flex-direction: row;
@@ -966,17 +1068,6 @@ tap-highlight-color: transparent;
   .foot-inner {
     flex-wrap: nowrap;
     padding: 36px 0;
-  }
-  
-  /* Nom levels */
-  .nom-levels {
-    flex-direction: row;
-    align-items: stretch;
-  }
-  
-  .nom-sep {
-    transform: rotate(0deg);
-    padding: 0 6px;
   }
   
   /* Spectrum */

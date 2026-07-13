@@ -5,9 +5,9 @@
   <section class="hero">
     <div>
       <div class="eyebrow" style="margin-bottom:22px;">{{ site.Params.org }}</div>
-      <h1>Data Science &amp; Bioinformatics for Mass&nbsp;Spectrometry of Small Molecules</h1>
+      <h1>Data Science &amp; Bioinformatics for Mass&nbsp;Spectrometry of Small&nbsp;Molecules</h1>
       <p class="lead" style="margin-bottom:30px;">We build efficient algorithms, tools and workflows to identify and quantify lipids and other small molecules — applied to human, microbial and plant lipidomics.</p>
-      <div style="display:flex; gap:14px;">
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
         <a class="btn btn-gold" href="{{ "research/" | relURL }}">Explore our research</a>
         <a class="btn btn-ghost" href="{{ "tools/" | relURL }}">Our tools</a>
       </div>
@@ -21,177 +21,330 @@
   <section style="padding:24px 0 6px;">
     <div class="eyebrow eyebrow-teal" style="margin-bottom:10px;">Research</div>
     <h2 class="h2" style="margin-bottom:8px;">Four directions, one pipeline</h2>
-    <p class="lead" style="margin-bottom:4px;">From raw names and spectra to comparable, shareable results — each direction backed by an open-source tool or standard.</p>
+    <p class="lead" style="margin-bottom:20px;">A lipid name becomes an assay, the assay becomes a measured lipidome, and the lipidome becomes a dataset anyone can reuse. Each hand-off is backed by an open-source tool or a community standard.</p>
+    <div class="grammar">
+      <span class="item"><span class="sw dash"></span>input — whatever shape it arrives in</span>
+      <span class="item"><span class="sw teal"></span>computation — what the tool does</span>
+      <span class="item"><span class="sw gold"></span>the artefact the stage hands on</span>
+    </div>
   </section>
 
-  <!-- 01 · Harmonized naming → Goslin -->
+  <!-- ============================================================
+       01 · Harmonized naming → Goslin
+       Geometry: a funnel (many dialects converge) over a nesting ladder.
+       ============================================================ -->
   {{ $a := index hugo.Data.research.areas 0 }}
-  <section style="padding:18px 0 4px;">
+  <section style="padding:34px 0 4px;">
     <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:8px;">
       <span class="badge-num" style="font-size:15px;">{{ $a.num }}</span>
       <h3 style="font-family:var(--display); font-weight:600; font-size:23px; color:var(--ink); margin:0; letter-spacing:-0.01em;">{{ $a.title }}</h3>
     </div>
     <p style="font-size:16px; line-height:1.6; color:var(--ink-3); margin:0 0 22px; max-width:820px;">{{ $a.body }}</p>
+
     <div class="diagram-cap"><span class="t">Goslin</span><span class="d">Reading any lipid dialect into one canonical shorthand</span></div>
-    <div class="nom">
-      <div class="nom-io">
-        <div>
-          <div class="nom-col-label">Input — any nomenclature</div>
-          <div class="nom-in">
-            <span>GPCho(16:0/18:1(9Z))</span>
-            <span>PtdCho 16:0-18:1</span>
-            <span>PC(16:0/18:1(9Z))</span>
-            <span>phosphatidylcholine 34:1</span>
+    <div class="dgm">
+      <div class="dgm-stage">
+        <div class="gos-funnel">
+          <div>
+            <div class="dgm-label">Input — four names for one molecule</div>
+            <div class="dgm-in">
+              <div class="dgm-in-row"><div class="v">GPCho(16:0/18:1(9Z))</div><div class="k">LIPID MAPS legacy</div></div>
+              <div class="dgm-in-row"><div class="v">PtdCho(16:0/18:1(9Z))</div><div class="k">Ptd- convention</div></div>
+              <div class="dgm-in-row"><div class="v">PC(16:0/18:1(9Z))</div><div class="k">parenthesised shorthand</div></div>
+              <div class="dgm-in-row"><div class="v">1-hexadecanoyl-2-(9Z-octadecenoyl)-sn-glycero-3-phosphocholine</div><div class="k">IUPAC systematic</div></div>
+            </div>
+          </div>
+
+          <div class="gos-mid">
+            <div class="gos-op">Goslin</div>
+            <!-- The four dialects converging on one name. The viewBox height matches
+                 the rendered height of the input column, so preserveAspectRatio="none"
+                 scales it ~1:1 and does not distort the curves. -->
+            <svg class="gos-converge" viewBox="0 0 104 250" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <path d="M0 30  C 58 30,  46 125, 100 125"/>
+              <path d="M0 88  C 58 88,  46 125, 100 125"/>
+              <path d="M0 146 C 58 146, 46 125, 100 125"/>
+              <path d="M0 210 C 58 210, 46 125, 100 125"/>
+              <circle class="hot" cx="100" cy="125" r="4"/>
+            </svg>
+          </div>
+
+          <div class="gos-canon">
+            <div class="dgm-label gold">Canonical — LIPID MAPS shorthand</div>
+            <div class="dgm-out">PC 16:0/18:1(9Z)</div>
           </div>
         </div>
-        <div class="nom-arrow">
-          <div class="g">Goslin</div>
-          <div class="a">→</div>
-          <div style="font-family:var(--mono); font-size:11px; color:#a4b4b9;">normalize</div>
-        </div>
-        <div>
-          <div class="nom-col-label" style="color:var(--gold);">Canonical — LIPID MAPS shorthand</div>
-          <div class="nom-out">PC 16:0/18:1(9Z)</div>
-        </div>
+        <p class="dgm-note">All four strings name the <b>same molecule</b>. Goslin parses each dialect with a formal grammar and writes it exactly once — so two labs that spelled it differently now agree.</p>
       </div>
-      <div class="nom-levels">
-        <div class="nom-level"><div class="lv">Species</div><div class="val">PC 34:1</div><div class="sub">sum composition</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">Molecular species</div><div class="val">PC 16:0_18:1</div><div class="sub">acyl chains known</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">sn-position</div><div class="val">PC 16:0/18:1</div><div class="sub">sn-1 / sn-2 assigned</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv gold">Structure-defined</div><div class="val">PC 16:0/18:1(9Z)</div><div class="sub">double-bond position</div></div>
+
+      <div class="dgm-foot">
+        <p class="dgm-foot-t">The same molecule, four levels of certainty</p>
+        <p class="dgm-foot-s">A shorthand name is a claim about a structure. Grey dashed is what the level does <em>not</em> resolve; gold is the one new fact it pins down.</p>
+        <picture>
+          <source media="(max-width: 760px)" srcset="{{ "img/goslin-levels-narrow.svg" | relURL }}">
+          <img class="dgm-fig bare" src="{{ "img/goslin-levels.svg" | relURL }}" alt="The lipid PC 16:0/18:1(9Z) drawn four times, once per level of shorthand. At species level (PC 34:1) only the total of 34 carbons and one double bond is known, and both acyl chains are drawn as undetermined dashed tails. At molecular-species level (PC 16:0_18:1) the two chains are identified as 16:0 and 18:1, but either may be attached at either position. At sn-position level (PC 16:0/18:1) the 16:0 chain is placed at sn-1 and the 18:1 chain at sn-2. At structure-defined level (PC 16:0/18:1(9Z)) the double bond is pinned to carbon 9 in the Z configuration, giving the chain its characteristic cis kink.">
+        </picture>
+        <p class="dgm-note">Each level <b>nests inside</b> the one above it. Deeper is not better: the level you may report is the level your evidence supports — Goslin makes that explicit instead of quietly guessing.</p>
       </div>
+    </div>
+
+    <div class="pipe">
+      <span class="node"></span>
+      <span class="txt">hands on — canonical names</span>
+      <span class="line"></span>
     </div>
   </section>
 
-  <!-- 02 · Targeted & quantitative workflows → LipidCreator -->
+  <!-- ============================================================
+       02 · Targeted & quantitative workflows → LipidCreator
+       Geometry: the tool emits a spectrum, so show the spectrum.
+       ============================================================ -->
   {{ $a := index hugo.Data.research.areas 1 }}
-  <section style="padding:48px 0 4px; border-top:1px solid var(--line); margin-top:24px;">
+  <section style="padding:44px 0 4px; border-top:1px solid var(--line); margin-top:26px;">
     <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:8px;">
       <span class="badge-num" style="font-size:15px;">{{ $a.num }}</span>
       <h3 style="font-family:var(--display); font-weight:600; font-size:23px; color:var(--ink); margin:0; letter-spacing:-0.01em;">{{ $a.title }}</h3>
     </div>
     <p style="font-size:16px; line-height:1.6; color:var(--ink-3); margin:0 0 22px; max-width:820px;">{{ $a.body }}</p>
-    <div class="diagram-cap"><span class="t teal">LipidCreator</span><span class="d">Designing targeted assays and in-silico spectral libraries</span></div>
-    <div class="nom">
-      <div class="nom-io">
-        <div>
-          <div class="nom-col-label">Input — lipid classes &amp; settings</div>
-          <div class="nom-chips">
-            <span class="nom-chip">PC</span><span class="nom-chip">PE</span><span class="nom-chip">TG</span><span class="nom-chip">SM</span><span class="nom-chip">Cer</span><span class="nom-chip">60+ classes</span>
+
+    <div class="diagram-cap"><span class="t teal">LipidCreator</span><span class="d">Predicting the spectrum before the sample is ever run</span></div>
+    <div class="dgm">
+      <div class="dgm-stage">
+        <div class="dgm-io io-wide">
+          <div>
+            <div class="dgm-label">Input — classes &amp; acquisition settings</div>
+            <div class="dgm-chips">
+              <span class="dgm-chip dash">PC</span><span class="dgm-chip dash">PE</span><span class="dgm-chip dash">TG</span>
+              <span class="dgm-chip dash">SM</span><span class="dgm-chip dash">Cer</span><span class="dgm-chip dash">60+ classes</span>
+            </div>
+            <div class="dgm-chips" style="margin-top:9px;">
+              <span class="dgm-chip dash">adducts</span><span class="dgm-chip dash">collision energy</span><span class="dgm-chip dash">polarity</span>
+            </div>
+            <p class="dgm-note">No sample, no measurement — just the chemistry of how each class fragments.</p>
           </div>
-          <div class="nom-chips" style="margin-top:10px;">
-            <span class="nom-chip">precursor / fragment ions</span><span class="nom-chip">collision energy</span>
+
+          <div class="dgm-arrow">
+            <div class="name">LipidCreator</div>
+            <div class="glyph" aria-hidden="true">→</div>
+            <div class="verb">compute</div>
           </div>
-        </div>
-        <div class="nom-arrow teal">
-          <div class="g">LipidCreator</div>
-          <div class="a">→</div>
-          <div style="font-family:var(--mono); font-size:11px; color:#a4b4b9;">compute</div>
-        </div>
-        <div>
-          <div class="nom-col-label" style="color:var(--teal);">Output — assay &amp; library</div>
-          <div class="nom-out teal">in-silico spectral library</div>
-          <div class="nom-chips" style="margin-top:10px;">
-            <span class="nom-chip teal">transition list</span><span class="nom-chip teal">→ Skyline</span>
+
+          <div>
+            <div class="dgm-label teal">Output — in-silico MS/MS</div>
+            <picture>
+              <source media="(max-width: 760px)" srcset="{{ "img/lipidcreator-msms-spectrum-narrow.svg" | relURL }}">
+              <img class="dgm-fig" src="{{ "img/lipidcreator-msms-spectrum.svg" | relURL }}" alt="Predicted positive-mode MS/MS spectrum of PC 16:0/18:1. The base peak at m/z 184.07 is the phosphocholine head group, identifying the class. Peaks at m/z 496.34 and 522.36 correspond to the 16:0 and 18:1 acyl chains, identifying the chains. These three fragments are exported as the assay's SRM transitions; the precursor is at m/z 760.59.">
+            </picture>
+            <p class="dgm-note">PC 16:0/18:1, positive mode. The head-group ion names the <b>class</b>; the two chain fragments name the <b>chains</b>. Those three become the assay.</p>
           </div>
         </div>
       </div>
-      <div class="nom-levels">
-        <div class="nom-level"><div class="lv">Select</div><div class="val">classes &amp; adducts</div><div class="sub">60+ lipid classes</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">Compute</div><div class="val">fragment masses</div><div class="sub">MS/MS in silico</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">Build</div><div class="val">spectral library</div><div class="sub">intensities &amp; transitions</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv gold">Export</div><div class="val">Skyline assay</div><div class="sub">acquire &amp; quantify</div></div>
+
+      <div class="dgm-foot">
+        <p class="dgm-foot-t">From a list of classes to an instrument method</p>
+        <p class="dgm-foot-s">Here the stages really are sequential — each one consumes the last.</p>
+        <div class="dgm-steps">
+          <div class="dgm-step">
+            <div class="n">01</div>
+            <div class="t">Select</div>
+            <div class="s">Lipid classes, adducts and the chains worth targeting.</div>
+          </div>
+          <div class="dgm-step">
+            <div class="n">02</div>
+            <div class="t">Compute</div>
+            <div class="s">Fragment masses and intensities, from fragmentation rules.</div>
+          </div>
+          <div class="dgm-step">
+            <div class="n">03</div>
+            <div class="t">Build</div>
+            <div class="s">An in-silico spectral library covering the whole panel.</div>
+          </div>
+          <div class="dgm-step hands-on">
+            <div class="n">04</div>
+            <div class="t">Export to Skyline</div>
+            <div class="s">A transition list you can acquire and quantify against.</div>
+          </div>
+        </div>
       </div>
+    </div>
+
+    <div class="pipe">
+      <span class="node"></span>
+      <span class="txt">hands on — assays, and the lipidomes they measure</span>
+      <span class="line"></span>
     </div>
   </section>
 
-  <!-- 03 · Comparison, ML & cloud analysis → LipidSpace -->
+  <!-- ============================================================
+       03 · Comparison, ML & cloud analysis → LipidSpace
+       Geometry: one space, repeated — because comparison is the point.
+       ============================================================ -->
   {{ $a := index hugo.Data.research.areas 2 }}
-  <section style="padding:48px 0 4px; border-top:1px solid var(--line); margin-top:24px;">
+  <section style="padding:44px 0 4px; border-top:1px solid var(--line); margin-top:26px;">
     <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:8px;">
       <span class="badge-num" style="font-size:15px;">{{ $a.num }}</span>
       <h3 style="font-family:var(--display); font-weight:600; font-size:23px; color:var(--ink); margin:0; letter-spacing:-0.01em;">{{ $a.title }}</h3>
     </div>
     <p style="font-size:16px; line-height:1.6; color:var(--ink-3); margin:0 0 22px; max-width:820px;">{{ $a.body }}</p>
-    <div class="diagram-cap"><span class="t teal">LipidSpace</span><span class="d">Comparing whole lipidomes in a shared structural space</span></div>
-    <div class="nom">
-      <div class="nom-io">
-        <div>
-          <div class="nom-col-label">Input — lipidome datasets</div>
-          <table class="nom-table">
-            <thead>
-              <tr><th>Name</th><th>Study A</th><th>Study B</th><th>Study C</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>PC 34:1</td><td>0.42</td><td>0.38</td><td>0.51</td></tr>
-              <tr><td>PE 36:2</td><td>0.18</td><td>0.22</td><td>0.15</td></tr>
-              <tr><td>TG 52:3</td><td>0.27</td><td>0.31</td><td>0.24</td></tr>
-              <tr><td>SM 34:1</td><td>0.09</td><td>0.07</td><td>0.10</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="nom-arrow teal">
-          <div class="g">LipidSpace</div>
-          <div class="a">→</div>
-          <div style="font-family:var(--mono); font-size:11px; color:#a4b4b9;">embed</div>
-        </div>
-        <div>
-          <div class="nom-col-label" style="color:var(--teal);">Output — structural space</div>
-          <img class="nom-projection" src="{{ "img/lipidspace-three-lipidomes-projection.svg" | relURL }}" alt="LipidSpace projection of three lipidomes, points coloured by lipid category (SP, GL, GP, ST, FA)">
+
+    <div class="diagram-cap"><span class="t teal">LipidSpace</span><span class="d">Giving every lipid a place, so whole lipidomes can be compared</span></div>
+    <div class="dgm">
+      <div class="dgm-stage">
+        <div class="dgm-io io-wide">
+          <div>
+            <div class="dgm-label">Input — a table of lipids and abundances</div>
+            <table class="dgm-table">
+              <thead>
+                <tr><th scope="col">Lipid</th><th scope="col">Plasma</th><th scope="col">Liver</th><th scope="col">Microbial</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>PC 34:1</td><td>0.42</td><td>0.38</td><td>0.51</td></tr>
+                <tr><td>PE 36:2</td><td>0.18</td><td>0.22</td><td>0.15</td></tr>
+                <tr><td>TG 52:3</td><td>0.27</td><td>0.31</td><td>—</td></tr>
+                <tr><td>SM 34:1</td><td>0.09</td><td>0.07</td><td>—</td></tr>
+                <tr><td>Chol</td><td>0.14</td><td>0.11</td><td>—</td></tr>
+              </tbody>
+            </table>
+            <p class="dgm-note">A table says nothing about how the lipids relate to <b>each other</b>.</p>
+          </div>
+
+          <div class="dgm-arrow">
+            <div class="name">LipidSpace</div>
+            <div class="glyph" aria-hidden="true">→</div>
+            <div class="verb">embed</div>
+          </div>
+
+          <div>
+            <div class="dgm-label teal">Output — one shared structural space</div>
+            <picture>
+              <source media="(max-width: 760px)" srcset="{{ "img/lipidspace-structural-space-narrow.svg" | relURL }}">
+              <img class="dgm-fig" src="{{ "img/lipidspace-structural-space.svg" | relURL }}" alt="A scatter plot in which each point is a lipid, positioned by structural similarity so that structurally related lipids fall close together, and coloured by category: glycerophospholipids, glycerolipids, sphingolipids, sterols and fatty acyls. The five categories form distinct regions of the space.">
+            </picture>
+            <p class="dgm-note">The space is built from the <b>lipid structures themselves</b>, not from the measurements — so any lipidome can be projected into it.</p>
+          </div>
         </div>
       </div>
-      <div class="nom-levels">
-        <div class="nom-level"><div class="lv">Build</div><div class="val">structural space</div><div class="sub">from the lipids themselves</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">Compare</div><div class="val">lipidome distance</div><div class="sub">how similar are two studies</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv gold">Select</div><div class="val">explanatory lipids</div><div class="sub">ML feature selection</div></div>
+
+      <div class="dgm-foot">
+        <p class="dgm-foot-t">The same space, three lipidomes</p>
+        <p class="dgm-foot-s">Once every lipidome lives in one space, comparing them is a matter of geometry — and what is <em>missing</em> becomes as visible as what is there.</p>
+        <picture>
+          <source media="(max-width: 760px)" srcset="{{ "img/lipidspace-three-lipidomes-narrow.svg" | relURL }}">
+          <img class="dgm-fig bare" src="{{ "img/lipidspace-three-lipidomes.svg" | relURL }}" alt="The same structural space repeated three times. In each panel the lipids measured in that lipidome are drawn in their category colour and every other lipid is ghosted in grey, so coverage gaps appear as holes. Plasma covers the sterol region; liver covers the space broadly; the microbial lipidome has no sterols, almost no sphingolipids and few glycerolipids, but dense fatty acyls.">
+        </picture>
+        <div class="ls-dist">
+          <span class="k">Lipidome distance</span>
+          <span class="ls-pair">plasma ↔ liver <b>0.42</b></span>
+          <span class="ls-pair">plasma ↔ microbial <b>0.63</b></span>
+          <span class="ls-pair">liver ↔ microbial <b>0.61</b></span>
+        </div>
+        <p class="dgm-note">Distances fall straight out of the geometry, and feature selection then asks the useful question: <b>which lipids</b> drive them apart?</p>
       </div>
+    </div>
+
+    <div class="pipe">
+      <span class="node"></span>
+      <span class="txt">hands on — results worth sharing</span>
+      <span class="line"></span>
     </div>
   </section>
 
-  <!-- 04 · FAIR data & standards → mzTab-M + mzQC -->
+  <!-- ============================================================
+       04 · FAIR data & standards → mzTab-M + mzQC
+       Geometry: ragged input snapping onto one grid.
+       ============================================================ -->
   {{ $a := index hugo.Data.research.areas 3 }}
-  <section style="padding:48px 0 72px; border-top:1px solid var(--line); margin-top:24px;">
+  <section style="padding:44px 0 72px; border-top:1px solid var(--line); margin-top:26px;">
     <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:8px;">
       <span class="badge-num" style="font-size:15px;">{{ $a.num }}</span>
       <h3 style="font-family:var(--display); font-weight:600; font-size:23px; color:var(--ink); margin:0; letter-spacing:-0.01em;">{{ $a.title }}</h3>
     </div>
     <p style="font-size:16px; line-height:1.6; color:var(--ink-3); margin:0 0 22px; max-width:820px;">{{ $a.body }}</p>
-    <div class="diagram-cap"><span class="t teal">mzTab-M · mzQC</span><span class="d">Turning heterogeneous results into FAIR, AI-ready datasets</span></div>
-    <div class="nom">
-      <div class="nom-io">
-        <div>
-          <div class="nom-col-label">Input — heterogeneous results</div>
-          <div class="nom-chips">
-            <span class="nom-chip">vendor export</span><span class="nom-chip">custom .xlsx</span><span class="nom-chip">tool-specific table</span>
+
+    <div class="diagram-cap"><span class="t teal">mzTab-M · mzQC</span><span class="d">Every lab reports differently — until the format says how</span></div>
+    <div class="dgm">
+      <div class="dgm-stage">
+        <div class="dgm-io">
+          <div>
+            <div class="dgm-label">Input — three labs, three shapes</div>
+            <div class="mz-ragged">
+              <div class="mz-card">
+                <div class="h">vendor export · .csv</div>
+                <div class="mz-cells"><span>Name</span><span>Area</span><span>RT</span></div>
+              </div>
+              <div class="mz-card">
+                <div class="h">lab spreadsheet · .xlsx</div>
+                <div class="mz-cells"><span>lipid</span><span>conc</span><span class="hole">units?</span><span>ISTD</span></div>
+              </div>
+              <div class="mz-card">
+                <div class="h">tool output · .tsv</div>
+                <div class="mz-cells"><span>id</span><span>intensity</span></div>
+              </div>
+            </div>
+            <p class="dgm-note">Different columns, different names, no units. Nothing here can be pooled, and nothing can be checked.</p>
           </div>
-        </div>
-        <div class="nom-arrow teal">
-          <div class="g">mzTab-M + mzQC</div>
-          <div class="a">→</div>
-          <div style="font-family:var(--mono); font-size:11px; color:#a4b4b9;">standardize</div>
-        </div>
-        <div>
-          <div class="nom-col-label" style="color:var(--teal);">Output — FAIR dataset</div>
-          <div class="nom-out teal">mzTab-M + mzQC</div>
-          <div class="nom-chips" style="margin-top:10px;">
-            <span class="nom-chip teal">findable</span><span class="nom-chip teal">interoperable</span><span class="nom-chip teal">AI-ready</span>
+
+          <div class="dgm-arrow">
+            <div class="name">mzTab-M + mzQC</div>
+            <div class="glyph" aria-hidden="true">→</div>
+            <div class="verb">align</div>
+          </div>
+
+          <div>
+            <div class="dgm-label gold">Output — one FAIR record</div>
+            <div class="mz-record">
+              <div class="mz-row"><span class="p">MTD</span><span class="c"><i>mzTab-version</i> 2.0.0-M</span></div>
+              <div class="mz-row"><span class="p">SML</span><span class="c"><i>PC 34:1</i> 0.42 · 0.38 · 0.51</span></div>
+              <div class="mz-row"><span class="p">SMF</span><span class="c"><i>PC 16:0/18:1</i> 760.5851</span></div>
+              <div class="mz-row"><span class="p">SME</span><span class="c"><i>PC 16:0/18:1(9Z)</i> [MS, MS:1002890]</span></div>
+            </div>
+            <p class="dgm-note">One grid, declared units, and an <b>evidence trail</b> from the reported number back to the spectrum that justified it.</p>
           </div>
         </div>
       </div>
-      <div class="nom-levels">
-        <div class="nom-level"><div class="lv">Report</div><div class="val">quantitative results</div><div class="sub">mzTab-M structure</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv">Assess</div><div class="val">quality metrics</div><div class="sub">mzQC</div></div>
-        <div class="nom-sep">→</div>
-        <div class="nom-level"><div class="lv gold">Share</div><div class="val">public repositories</div><div class="sub">reusable &amp; AI-ready</div></div>
+
+      <div class="dgm-foot">
+        <p class="dgm-foot-t">mzQC — and is the run any good?</p>
+        <p class="dgm-foot-s">A format that carries its own quality metrics can be trusted by a machine, which is what makes a dataset genuinely AI-ready.</p>
+        <div class="qc-strip">
+          <div class="qc-metric">
+            <span class="qc-dot ok" aria-hidden="true"></span>
+            <span class="m">Identified small molecules</span>
+            <span class="v">412 <i class="st">pass</i></span>
+            <span class="qc-gauge" role="img" aria-label="412 identifications, above the acceptance threshold of 300">
+              <i style="width:69%"></i><b style="left:50%"></b>
+            </span>
+            <span class="qc-scale"><span>0</span><span>threshold 300</span><span>600</span></span>
+          </div>
+          <div class="qc-metric">
+            <span class="qc-dot ok" aria-hidden="true"></span>
+            <span class="m">Median retention-time shift</span>
+            <span class="v">0.8 s <i class="st">pass</i></span>
+            <span class="qc-gauge" role="img" aria-label="0.8 second median shift, within the 3 second tolerance">
+              <i style="width:16%"></i><b style="left:60%"></b>
+            </span>
+            <span class="qc-scale"><span>0 s</span><span>tolerance 3 s</span><span>5 s</span></span>
+          </div>
+          <div class="qc-metric">
+            <span class="qc-dot ok" aria-hidden="true"></span>
+            <span class="m">Internal-standard CV</span>
+            <span class="v">6.4 % <i class="st">pass</i></span>
+            <span class="qc-gauge" role="img" aria-label="6.4 percent coefficient of variation, within the 15 percent limit">
+              <i style="width:26%"></i><b style="left:60%"></b>
+            </span>
+            <span class="qc-scale"><span>0 %</span><span>limit 15 %</span><span>25 %</span></span>
+          </div>
+          <div class="qc-metric">
+            <span class="qc-dot flag" aria-hidden="true"></span>
+            <span class="m">MS2 spectra below intensity threshold</span>
+            <span class="v">12.4 % <i class="st">flagged</i></span>
+            <span class="qc-gauge" role="img" aria-label="12.4 percent of MS2 spectra fall below the intensity threshold, exceeding the 10 percent limit — flagged">
+              <i class="over" style="width:62%"></i><b style="left:50%"></b>
+            </span>
+            <span class="qc-scale"><span>0 %</span><span>limit 10 %</span><span>20 %</span></span>
+          </div>
+        </div>
+        <p class="dgm-note">The flag is the point: a reusable dataset is one that <b>tells you where not to trust it</b> — and a machine can read that straight out of the file.</p>
       </div>
     </div>
   </section>
@@ -221,7 +374,14 @@
   <section style="padding:64px 0;">
     <div class="eyebrow eyebrow-teal" style="margin-bottom:10px;">Tools · de.NBI “Lipidomics for Life Sciences”</div>
     <h2 class="h2" style="margin-bottom:8px;">Open-source software we build</h2>
-    <p class="lead" style="margin-bottom:32px;">As part of the <a href="https://www.denbi.de" target="_blank" title="de.NBI Network Homepage">German Network for Bioinformatics Infrastructure (de.NBI) and ELIXIR Germany</a> - LIFS consortium — we contribute to a connected suite of lipidomics tools, from identification to structural comparison.</p>
+    <p class="lead" style="margin-bottom:26px;">As part of the <a href="https://www.denbi.de" target="_blank" rel="noopener" title="de.NBI Network Homepage">German Network for Bioinformatics Infrastructure (de.NBI) and ELIXIR Germany</a> — LIFS consortium — we contribute to a connected suite of lipidomics tools, from identification to structural comparison.</p>
+
+    <picture>
+      <source media="(max-width: 760px)" srcset="{{ "img/lifs-tool-suite-isometric-narrow.svg" | relURL }}">
+      <img class="suite-fig" src="{{ "img/lifs-tool-suite-isometric.svg" | relURL }}" alt="An isometric technical drawing of the four tools as four connected stations. Goslin normalizes lipid names; LipidCreator builds targeted assays and in-silico spectra; LipidSpace compares whole lipidomes in a shared structural space; mzTab-M and mzQC report the results as FAIR data. Each station carries a miniature of its own diagram, and gold markers show the data passing from one station to the next.">
+    </picture>
+    <p class="dgm-note" style="text-align:center; margin:0 0 34px;">One pipeline, four stations — and the artefact each one hands to the next.</p>
+
     <div class="grid-4">
       {{ range hugo.Data.tools.categories }}{{ range .tools }}
         <a class="card card-link card-hover" href="{{ "tools/" | relURL }}#tool-{{ .name | urlize }}" style="padding:20px;">

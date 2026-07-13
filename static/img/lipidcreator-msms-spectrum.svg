@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" role="img" aria-labelledby="spT spD" font-family="'IBM Plex Mono', ui-monospace, monospace">
+<title id="spT">In-silico MS/MS spectrum of PC 16:0/18:1, computed by LipidCreator</title>
+<desc id="spD">A predicted positive-mode fragmentation spectrum of the precursor PC 16:0/18:1 at m/z 760.59. The base peak at m/z 184.07 is the phosphocholine head group, which identifies the lipid class. The fragments at m/z 496.34 and 522.36 correspond to the 16:0 and 18:1 acyl chains and identify the chains. These three fragments are exported as the SRM transitions of the assay.</desc>
+<rect width="660" height="330" fill="#ffffff"/>
+<g stroke="#e2ebec" stroke-width="1">
+  <line x1="62" y1="173.0" x2="632" y2="173.0"/>
+  <line x1="62" y1="78.0" x2="632" y2="78.0"/>
+</g>
+<g font-size="9.5" fill="#869a9f" text-anchor="end">
+  <text x="54" y="271.0">0</text>
+  <text x="54" y="176.0">50</text>
+  <text x="54" y="81.0">100</text>
+</g>
+<text transform="translate(20,173) rotate(-90)" text-anchor="middle" font-size="9.5" fill="#869a9f">rel. intensity %</text>
+<line x1="62" y1="268" x2="632" y2="268" stroke="#cfdde0" stroke-width="1"/>
+<g font-size="9.5" fill="#869a9f" text-anchor="middle">
+  <line x1="141.2" y1="268" x2="141.2" y2="272" stroke="#cfdde0" stroke-width="1"/>
+  <text x="141.2" y="284">200</text>
+  <line x1="299.5" y1="268" x2="299.5" y2="272" stroke="#cfdde0" stroke-width="1"/>
+  <text x="299.5" y="284">400</text>
+  <line x1="457.8" y1="268" x2="457.8" y2="272" stroke="#cfdde0" stroke-width="1"/>
+  <text x="457.8" y="284">600</text>
+  <line x1="616.2" y1="268" x2="616.2" y2="272" stroke="#cfdde0" stroke-width="1"/>
+  <text x="616.2" y="284">800</text>
+</g>
+<text x="632" y="300" font-size="10" fill="#52666d" text-anchor="end">m/z</text>
+<g stroke-linecap="round">
+  <line x1="128.6" y1="268" x2="128.6" y2="78.0" stroke="#c08327" stroke-width="3.5"/>
+  <line x1="361.5" y1="268" x2="361.5" y2="250.9" stroke="#2d7d92" stroke-width="2.5"/>
+  <line x1="375.8" y1="268" x2="375.8" y2="222.4" stroke="#c08327" stroke-width="3.5"/>
+  <line x1="382.1" y1="268" x2="382.1" y2="254.7" stroke="#2d7d92" stroke-width="2.5"/>
+  <line x1="396.4" y1="268" x2="396.4" y2="231.9" stroke="#c08327" stroke-width="3.5"/>
+  <line x1="440.0" y1="268" x2="440.0" y2="256.6" stroke="#2d7d92" stroke-width="2.5"/>
+  <line x1="585.0" y1="268" x2="585.0" y2="195.8" stroke="#143845" stroke-width="2.5"/>
+</g>
+<text x="128.6" y="69.0" font-size="11" font-weight="600" fill="#143845" text-anchor="middle">184.07</text>
+<text x="141.6" y="91.0" font-size="10.5" fill="#52666d">phosphocholine — class-diagnostic</text>
+<g stroke="#b9c9cd" stroke-width="1" fill="none">
+  <path d="M 375.8 218.4 L 353.8 192.4 L 345.8 192.4"/>
+  <path d="M 396.4 227.9 L 418.4 179.9 L 426.4 179.9"/>
+</g>
+<text x="341.8" y="189.4" font-size="11" font-weight="600" fill="#143845" text-anchor="end">496.34</text>
+<text x="341.8" y="202.4" font-size="10.5" fill="#52666d" text-anchor="end">LPC 16:0 — sn-1 chain</text>
+<text x="430.4" y="176.9" font-size="11" font-weight="600" fill="#143845">522.36</text>
+<text x="430.4" y="189.9" font-size="10.5" fill="#52666d">LPC 18:1 — sn-2 chain</text>
+<line x1="585.0" y1="155.8" x2="585.0" y2="189.8" stroke="#b9c9cd" stroke-width="1"/>
+<text x="585.0" y="129.8" font-size="10.5" fill="#52666d" text-anchor="middle">[M+H]⁺ precursor</text>
+<text x="585.0" y="143.8" font-size="11" font-weight="600" fill="#143845" text-anchor="middle">760.59</text>
+<g fill="#c08327">
+  <path d="M 124.6 275 L 132.6 275 L 128.6 269 Z"/>
+  <path d="M 371.8 275 L 379.8 275 L 375.8 269 Z"/>
+  <path d="M 392.4 275 L 400.4 275 L 396.4 269 Z"/>
+</g>
+<line x1="32" y1="292" x2="632" y2="292" stroke="#e2ebec" stroke-width="1"/>
+<g font-size="10.5" fill="#52666d">
+  <line x1="32" y1="306" x2="32" y2="318" stroke="#143845" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="42" y="316">precursor</text>
+  <line x1="134.45" y1="306" x2="134.45" y2="318" stroke="#2d7d92" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="144.45" y="316">computed fragment</text>
+  <line x1="285.29999999999995" y1="306" x2="285.29999999999995" y2="318" stroke="#c08327" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="295.29999999999995" y="316">exported as SRM transition</text>
+</g></svg>

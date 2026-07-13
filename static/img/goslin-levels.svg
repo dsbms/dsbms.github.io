@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1044 958" width="1044" height="958" role="img" aria-labelledby="glT glD" font-family="'IBM Plex Mono', ui-monospace, monospace">
+<title id="glT">One lipid, drawn at four levels of structural detail</title>
+<desc id="glD">The molecule PC 16:0/18:1(9Z) drawn four times, once per level of shorthand. At species level, PC 34:1, only the total — 34 carbons and one double bond — is known, and both acyl chains are drawn as undetermined dashed tails. At molecular-species level, PC 16:0_18:1, the two chains are identified as 16:0 and 18:1, but either may be attached at either position. At sn-position level, PC 16:0/18:1, the 16:0 chain is placed at sn-1 and the 18:1 chain at sn-2. At structure-defined level, PC 16:0/18:1(9Z), the double bond is pinned to carbon 9 in the Z configuration and the chain shows the characteristic cis kink. Each level nests inside the one above it; grey dashed parts are what that level leaves unresolved, and gold marks the one new fact it adds.</desc>
+<rect width="1044" height="958" fill="#ffffff"/>
+<text x="0.0" y="30.0" font-size="11.0" fill="#2d7d92" text-anchor="start" font-weight="700">SPECIES</text>
+<rect x="0" y="42" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="18" y="42" width="15" height="4" rx="2" fill="#e2ebec"/>
+<rect x="36" y="42" width="15" height="4" rx="2" fill="#e2ebec"/>
+<rect x="54" y="42" width="15" height="4" rx="2" fill="#e2ebec"/>
+<text x="0.0" y="74.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700">PC 34:1</text>
+<text x="0.0" y="96.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">only the sum is known: 34 carbons and one</text>
+<text x="0.0" y="110.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">C=C, shared between two unknown chains</text>
+<g transform="translate(292,32) scale(0.92)">
+<path d="M 214.0 56.0 L 196.0 88.0 L 214.0 120.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 214.0 120.0 L 215.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 215.0 152.0 L 190.0 167.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 165.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 165.0 152.0 L 140.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 140.0 166.0 L 115.0 152.0 L 90.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 205.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 187.0 169.0 L 202.0 192.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 175.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 76.0 156.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 74.0 174.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 91.0 149.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<text x="215.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="165.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="205.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="175.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="190.0" y="171.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">P</text>
+<text x="166.0" y="186.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">–</text>
+<text x="90.0" y="170.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">N</text>
+<text x="99.0" y="161.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">+</text>
+<path d="M 214.0 56.0 L 240.5 43.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 240.5 43.0 L 265.0 55.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 265.0 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 268.6 55.0 L 268.6 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 196.0 88.0 L 223.0 101.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 223.0 101.0 L 248.0 116.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 248.0 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 244.4 116.0 L 244.4 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 287.0 42.5 L 309.0 55.0 L 331.0 42.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 331.0 42.5 L 355.0 30.5 L 379.0 42.5 L 403.0 30.5" fill="none" stroke="#aebfc4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
+<text x="423.0" y="34.5" font-size="12.0" fill="#aebfc4" text-anchor="start" font-weight="600">n = ?</text>
+<path d="M 248.0 116.0 L 270.0 128.5 L 292.0 116.0 L 314.0 128.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 314.0 128.5 L 338.0 140.5 L 362.0 128.5 L 386.0 140.5" fill="none" stroke="#aebfc4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
+<text x="406.0" y="142.5" font-size="12.0" fill="#aebfc4" text-anchor="start" font-weight="600">n = ?</text>
+<text x="652.0" y="200.0" font-size="13.0" fill="#c08327" text-anchor="end" font-weight="700">Σ 34 carbons · 1 C=C</text>
+</g>
+<line x1="0" y1="240" x2="1044" y2="240" stroke="#e2ebec" stroke-width="1"/>
+<text x="0.0" y="262.0" font-size="11.0" fill="#2d7d92" text-anchor="start" font-weight="700">MOLECULAR SPECIES</text>
+<rect x="0" y="274" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="18" y="274" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="36" y="274" width="15" height="4" rx="2" fill="#e2ebec"/>
+<rect x="54" y="274" width="15" height="4" rx="2" fill="#e2ebec"/>
+<text x="0.0" y="306.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700">PC </text>
+<rect x="25.8" y="292.0" width="92.4" height="21.0" rx="3" fill="#fbf2dd" stroke="#ecd5a3" stroke-width="1"/>
+<text x="28.8" y="306.0" font-size="16.0" fill="#c08327" text-anchor="start" font-weight="700">16:0_18:1</text>
+<text x="122.2" y="306.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700"></text>
+<text x="0.0" y="328.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">both chains are now identified — but not</text>
+<text x="0.0" y="342.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">which one is attached where</text>
+<g transform="translate(292,264) scale(0.92)">
+<path d="M 214.0 56.0 L 196.0 88.0 L 214.0 120.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 214.0 120.0 L 215.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 215.0 152.0 L 190.0 167.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 165.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 165.0 152.0 L 140.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 140.0 166.0 L 115.0 152.0 L 90.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 205.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 187.0 169.0 L 202.0 192.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 175.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 76.0 156.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 74.0 174.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 91.0 149.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<text x="215.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="165.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="205.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="175.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="190.0" y="171.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">P</text>
+<text x="166.0" y="186.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">–</text>
+<text x="90.0" y="170.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">N</text>
+<text x="99.0" y="161.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">+</text>
+<path d="M 214.0 56.0 L 240.5 43.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 240.5 43.0 L 265.0 55.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 265.0 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 268.6 55.0 L 268.6 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 196.0 88.0 L 223.0 101.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 223.0 101.0 L 248.0 116.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 248.0 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 244.4 116.0 L 244.4 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 287.0 42.5 L 309.0 55.0 L 331.0 42.5 L 353.0 55.0 L 375.0 42.5 L 397.0 55.0 L 419.0 42.5 L 441.0 55.0 L 463.0 42.5 L 485.0 55.0 L 507.0 42.5 L 529.0 55.0 L 551.0 42.5 L 573.0 55.0 L 595.0 42.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 270.0 128.5 L 292.0 116.0 L 314.0 128.5 L 336.0 116.0 L 358.0 128.5 L 380.0 116.0 L 402.0 128.5 L 424.0 116.0 L 446.0 128.5 L 468.0 116.0 L 490.0 128.5 L 512.0 116.0 L 534.0 128.5 L 556.0 116.0 L 578.0 128.5 L 600.0 116.0 L 622.0 128.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<rect x="270.0" y="96.0" width="352.0" height="40" rx="5" fill="none" stroke="#aebfc4" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="446.0" y="152.0" font-size="10.9" fill="#aebfc4" text-anchor="middle" font-weight="400">one C=C — position not resolved</text>
+<path d="M 243 40 C 214 62, 214 108, 243 130" fill="none" stroke="#aebfc4" stroke-width="1.4" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>
+<text x="206.0" y="90.0" font-size="16.3" fill="#aebfc4" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">?</text>
+<text x="652.0" y="26.0" font-size="12.5" fill="#c08327" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">16:0</text>
+<text x="652.0" y="92.0" font-size="12.5" fill="#c08327" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">18:1</text>
+<text x="120.0" y="24.0" font-size="10.9" fill="#aebfc4" text-anchor="start" font-weight="400">either chain may sit at either position</text>
+</g>
+<line x1="0" y1="472" x2="1044" y2="472" stroke="#e2ebec" stroke-width="1"/>
+<text x="0.0" y="494.0" font-size="11.0" fill="#2d7d92" text-anchor="start" font-weight="700">SN-POSITION</text>
+<rect x="0" y="506" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="18" y="506" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="36" y="506" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="54" y="506" width="15" height="4" rx="2" fill="#e2ebec"/>
+<text x="0.0" y="538.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700">PC 16:0</text>
+<rect x="64.2" y="524.0" width="15.6" height="21.0" rx="3" fill="#fbf2dd" stroke="#ecd5a3" stroke-width="1"/>
+<text x="67.2" y="538.0" font-size="16.0" fill="#c08327" text-anchor="start" font-weight="700">/</text>
+<text x="83.8" y="538.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700">18:1</text>
+<text x="0.0" y="560.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">16:0 sits at sn-1 and 18:1 at sn-2;</text>
+<text x="0.0" y="574.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">the slash is what says so</text>
+<g transform="translate(292,496) scale(0.92)">
+<path d="M 214.0 56.0 L 196.0 88.0 L 214.0 120.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 214.0 120.0 L 215.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 215.0 152.0 L 190.0 167.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 165.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 165.0 152.0 L 140.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 140.0 166.0 L 115.0 152.0 L 90.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 205.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 187.0 169.0 L 202.0 192.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 175.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 76.0 156.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 74.0 174.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 91.0 149.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<text x="215.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="165.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="205.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="175.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="190.0" y="171.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">P</text>
+<text x="166.0" y="186.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">–</text>
+<text x="90.0" y="170.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">N</text>
+<text x="99.0" y="161.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">+</text>
+<path d="M 214.0 56.0 L 240.5 43.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 240.5 43.0 L 265.0 55.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 265.0 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 268.6 55.0 L 268.6 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 196.0 88.0 L 223.0 101.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 223.0 101.0 L 248.0 116.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 248.0 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 244.4 116.0 L 244.4 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 287.0 42.5 L 309.0 55.0 L 331.0 42.5 L 353.0 55.0 L 375.0 42.5 L 397.0 55.0 L 419.0 42.5 L 441.0 55.0 L 463.0 42.5 L 485.0 55.0 L 507.0 42.5 L 529.0 55.0 L 551.0 42.5 L 573.0 55.0 L 595.0 42.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 270.0 128.5 L 292.0 116.0 L 314.0 128.5 L 336.0 116.0 L 358.0 128.5 L 380.0 116.0 L 402.0 128.5 L 424.0 116.0 L 446.0 128.5 L 468.0 116.0 L 490.0 128.5 L 512.0 116.0 L 534.0 128.5 L 556.0 116.0 L 578.0 128.5 L 600.0 116.0 L 622.0 128.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<rect x="270.0" y="96.0" width="352.0" height="40" rx="5" fill="none" stroke="#aebfc4" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="446.0" y="152.0" font-size="10.9" fill="#aebfc4" text-anchor="middle" font-weight="400">one C=C — position not resolved</text>
+<text x="652.0" y="26.0" font-size="12.5" fill="#c08327" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">sn-1 · 16:0</text>
+<text x="652.0" y="92.0" font-size="12.5" fill="#c08327" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">sn-2 · 18:1</text>
+</g>
+<line x1="0" y1="704" x2="1044" y2="704" stroke="#e2ebec" stroke-width="1"/>
+<text x="0.0" y="726.0" font-size="11.0" fill="#2d7d92" text-anchor="start" font-weight="700">STRUCTURE-DEFINED</text>
+<rect x="0" y="738" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="18" y="738" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="36" y="738" width="15" height="4" rx="2" fill="#2d7d92"/>
+<rect x="54" y="738" width="15" height="4" rx="2" fill="#2d7d92"/>
+<text x="0.0" y="770.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700">PC 16:0/18:1</text>
+<rect x="112.2" y="756.0" width="44.4" height="21.0" rx="3" fill="#fbf2dd" stroke="#ecd5a3" stroke-width="1"/>
+<text x="115.2" y="770.0" font-size="16.0" fill="#c08327" text-anchor="start" font-weight="700">(9Z)</text>
+<text x="160.6" y="770.0" font-size="16.0" fill="#143845" text-anchor="start" font-weight="700"></text>
+<text x="0.0" y="792.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">the double bond is pinned to carbon 9,</text>
+<text x="0.0" y="806.0" font-size="10.5" fill="#869a9f" text-anchor="start" font-weight="400">in the Z (cis) configuration</text>
+<g transform="translate(292,728) scale(0.92)">
+<path d="M 214.0 56.0 L 196.0 88.0 L 214.0 120.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 214.0 120.0 L 215.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 215.0 152.0 L 190.0 167.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 165.0 152.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 165.0 152.0 L 140.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 140.0 166.0 L 115.0 152.0 L 90.0 166.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 205.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 187.0 169.0 L 202.0 192.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 190.0 167.0 L 175.0 190.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 76.0 156.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 74.0 174.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 90.0 166.0 L 91.0 149.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<text x="215.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="165.0" y="155.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="205.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="175.0" y="193.6" font-size="11.4" fill="#143845" text-anchor="middle" font-weight="600" stroke="#fff" stroke-width="3.3" paint-order="stroke">O</text>
+<text x="190.0" y="171.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">P</text>
+<text x="166.0" y="186.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">–</text>
+<text x="90.0" y="170.0" font-size="13.0" fill="#143845" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">N</text>
+<text x="99.0" y="161.0" font-size="9.8" fill="#143845" text-anchor="middle" font-weight="400">+</text>
+<path d="M 214.0 56.0 L 240.5 43.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 240.5 43.0 L 265.0 55.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 265.0 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 268.6 55.0 L 268.6 29.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 196.0 88.0 L 223.0 101.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 223.0 101.0 L 248.0 116.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 248.0 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 244.4 116.0 L 244.4 142.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 265.0 55.0 L 287.0 42.5 L 309.0 55.0 L 331.0 42.5 L 353.0 55.0 L 375.0 42.5 L 397.0 55.0 L 419.0 42.5 L 441.0 55.0 L 463.0 42.5 L 485.0 55.0 L 507.0 42.5 L 529.0 55.0 L 551.0 42.5 L 573.0 55.0 L 595.0 42.5" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 248.0 116.0 L 270.0 128.5 L 292.0 116.0 L 314.0 128.5 L 336.0 116.0 L 358.0 128.5 L 380.0 116.0 L 402.0 128.5 L 424.0 116.0 L 446.0 116.0 L 468.0 118.5 L 490.0 131.0 L 512.0 118.5 L 534.0 131.0 L 556.0 118.5 L 578.0 131.0 L 600.0 118.5 L 622.0 131.0" fill="none" stroke="#143845" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path d="M 424.0 116.0 L 446.0 116.0" fill="none" stroke="#c08327" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/><path d="M 424.0 119.6 L 446.0 119.6" fill="none" stroke="#c08327" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<text x="435.0" y="103.0" font-size="12.0" fill="#c08327" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">9Z</text>
+<text x="652.0" y="26.0" font-size="12.5" fill="#52666d" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">sn-1 · 16:0</text>
+<text x="652.0" y="92.0" font-size="12.5" fill="#52666d" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="3.3" paint-order="stroke">sn-2 · 18:1</text>
+</g>
+</svg>
